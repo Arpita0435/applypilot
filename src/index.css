@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply font-sans text-slate-700 antialiased bg-[#f4f8fc]; }
+  h1, h2, h3, h4 { @apply font-display text-navy-900; }
+}
+@layer components {
+  .card { @apply rounded-2xl border border-slate-200/70 bg-white p-5 shadow-[0_2px_20px_-8px_rgba(15,27,74,.15)]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed active:scale-[.98]; }
+  .btn-primary { @apply btn bg-gradient-to-r from-ice-500 to-frost-600 text-white shadow-lg shadow-ice-500/25 hover:brightness-110; }
+  .btn-ghost { @apply btn border border-slate-200 bg-white text-navy-800 hover:bg-ice-50; }
+  .btn-dark { @apply btn bg-navy-900 text-white hover:bg-navy-800; }
+  .input { @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-navy-900 outline-none transition placeholder:text-slate-400 focus:border-ice-400 focus:ring-4 focus:ring-ice-100; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium; }
+  .glass { @apply border border-white/40 bg-white/60 backdrop-blur-xl; }
+  .grad-text { @apply bg-gradient-to-r from-ice-500 to-frost-600 bg-clip-text text-transparent; }
+}
