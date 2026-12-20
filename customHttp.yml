@@ -1,0 +1,8 @@
+# Optional security headers for Amplify (see README)
+customHeaders:
+  - pattern: '**'
+    headers:
+      - key: X-Content-Type-Options
+        value: nosniff
+      - key: X-Frame-Options
+        value: DENY
